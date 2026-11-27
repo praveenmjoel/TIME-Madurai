@@ -1,4 +1,5 @@
 import { HUBS, NAV_GROUPS } from './hubs.mjs';
+import { legalFooterBlock } from './company.mjs';
 
 const SITE_URL = 'https://timemadurai.com';
 const WHATSAPP_NUMBER = '919159900266'; // Knowledge Hive Learning Services / TIME UG helpline
@@ -420,6 +421,7 @@ export function renderFooter() {
             <div class="text-white/20 text-xs">&copy; 2024 T.I.M.E. Madurai. All rights reserved.</div>
             <div class="text-white/20 text-xs tracking-widest uppercase">Not just exams. Trajectories.</div>
         </div>
+        ${legalFooterBlock()}
     </div>
 </footer>`;
 }

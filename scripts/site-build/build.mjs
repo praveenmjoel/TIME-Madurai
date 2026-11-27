@@ -6,6 +6,7 @@ import {
   renderFloatingCta, renderFooter, renderScripts, renderCounsellingScript,
   breadcrumbSchema,
 } from './lib/partials.mjs';
+import { LEGAL_PAGES } from './content/legal.mjs';
 import { engineeringPage } from './content/engineering.mjs';
 import { medicalPage } from './content/medical.mjs';
 import { counsellingPage } from './content/counselling.mjs';
@@ -160,6 +161,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = join(__dirname, '..', '..');
 
 const PAGES = [
+  ...LEGAL_PAGES,
   engineeringPage, medicalPage, counsellingPage, reservationPage,
   scholarshipsPage, educationLoansPage, examsPage, careersPage,
   collegeCutoffsPage, guidePage,
